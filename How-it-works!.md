@@ -1,4 +1,3 @@
-<h2>How it works:</h2>
 <ul>
   <li>Step 1: /trigger create_spawner</li>
   <li>Step 2: /trigger type_spawner</li>
